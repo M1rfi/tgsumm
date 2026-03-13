@@ -1,0 +1,10 @@
+.env
+.env.*
+.git
+.venv
+__pycache__
+*.pyc
+temp_processing
+uploads
+*.db
+*.log
